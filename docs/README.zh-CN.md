@@ -22,7 +22,7 @@
 
 [▶ 观看75秒实仿对照与 Data Scaling 视频](assets/openarm-data-scaling-v1.1.mp4?v=0f37a5cf7a8b9b35)
 
-[ 下载 OpenArm 1,000 条数据 → ](https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1) · [版本与证据说明](OPENARM-V1.1.md)
+[ 下载 OpenArm 1,000 条数据 → ](https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1)
 
 <a id="collaboration-in-action"></a>
 

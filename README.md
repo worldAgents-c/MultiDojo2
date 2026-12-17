@@ -22,7 +22,7 @@
 
 [▶ Watch the 75-second real/simulation and Data Scaling film](https://worldagents-c.github.io/MultiDojo2/assets/openarm-data-scaling-v1.1.mp4?v=0f37a5cf7a8b9b35)
 
-[ Download the OpenArm 1,000 demonstrations → ](https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1) · [Release and evidence notes](docs/OPENARM-V1.1.md)
+[ Download the OpenArm 1,000 demonstrations → ](https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1)
 
 ## Collaboration in action
 
