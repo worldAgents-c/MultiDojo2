@@ -1,5 +1,9 @@
 # Release and deployment
 
+## v1.1 — OpenArm real-scene reconstruction
+
+Adds a reviewed real/simulation comparison image, the 75-second Data Scaling film and the published 1,000-demonstration collection (500 native + 500 appearance). See [release and evidence notes](docs/OPENARM-V1.1.md). This is a presentation/data-link release; real-world physical equivalence is not established.
+
 MultiDojo² brings together the project website, documentation, task catalog, and collaborative manipulation showcases. The repository includes automated checks and a GitHub Pages deployment workflow.
 
 ## Preview and verify

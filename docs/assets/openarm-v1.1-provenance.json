@@ -1,0 +1,35 @@
+{
+  "version": "1.1",
+  "scope": "OpenArm reconstruction showcase and published training-data links",
+  "media": {
+    "openarm-data-scaling-v1.1.mp4": {
+      "sha256": "0f37a5cf7a8b9b35aae1887ad9bff1a04bbd48739b6c9002c3931b3167187edf",
+      "bytes": 23214977
+    },
+    "openarm-real-sim-v1.1.png": {
+      "sha256": "0a239f93598da0cb418850cefb9cd649faeeaa0542c53cd5b1c2c7f1aa8a414f",
+      "bytes": 4038731
+    },
+    "openarm-data-scaling-v1.1.jpg": {
+      "sha256": "050ad5b9d3c3ffddf6abc2f185480f2e9f572c28793e2aec8fd530ea3cb59ba5",
+      "bytes": 185531
+    }
+  },
+  "video_source": "Previously reviewed Data Scaling film v7, unchanged 1080p encoding",
+  "image_source": "Previously reviewed room reconstruction v4, original operation physics retained",
+  "dataset": {
+    "url": "https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1",
+    "revision": "b670d047fae5a173fa4137d4bdf5d50d4b36fa89",
+    "episodes": 1000,
+    "independent_native_executions": 500,
+    "appearance_derivatives": 500,
+    "train": 900,
+    "validation": 100
+  },
+  "original_simulation_physics_preserved": true,
+  "real_parameters_empirically_calibrated": false,
+  "zero_gap_verified": false,
+  "same_controller_transfer_verified": false,
+  "standalone_scene_distributed": false,
+  "new_physics_execution": false
+}

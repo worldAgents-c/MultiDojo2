@@ -11,3 +11,5 @@ license does not grant rights to those materials.
 
 The separately distributed training dataset and evaluation runtime require their
 own release terms; this website license does not assign a license to them.
+
+The OpenArm v1.1 presentation additionally contains user-supplied real laboratory footage and simulation comparisons. Its inclusion does not extend the website MIT license to third-party footage, depicted designs, assets, or separately distributed datasets.
