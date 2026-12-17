@@ -12,12 +12,9 @@
 | :---: | :---: | :---: | :---: |
 | **2,000+** | **20+** · 每类 100 条 | **2 / 3 / 4 / 8 臂** | **诊断 → 训练 → 复测** |
 
-
 <a id="openarm-v11"></a>
 
 ## v1.1 · 从真实场景到训练数据
-
-复现 OpenArm 真实操作场景，对照实拍与仿真中的抓取、投放和归位，再把一条示范扩展为多种场景配置。
 
 ![左：实拍场景；右：仿真场景复现](assets/openarm-real-sim-v1.1.png?v=0a239f93598da0cb)
 
@@ -25,11 +22,7 @@
 
 [▶ 观看75秒实仿对照与 Data Scaling 视频](assets/openarm-data-scaling-v1.1.mp4?v=0f37a5cf7a8b9b35)
 
-**新增 OpenArm 1,000 条训练示范：500 条独立原生仿真 + 500 条共享轨迹的外观衍生。** 900 条训练 / 100 条验证；中英文颜色指令、15 Hz 图像与 30 Hz 动作，加载方法见数据集。
-
 [ 下载 OpenArm 1,000 条数据 → ](https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1) · [版本与证据说明](OPENARM-V1.1.md)
-
-实拍与仿真并排展示，保留原仿真操作区的几何、碰撞、质量和摩擦设置。外观与相机仍有差异；真实质量、摩擦及驱动参数尚未完成实测标定，不代表零差距或任意轨迹的实机可执行保证。
 
 <a id="collaboration-in-action"></a>
 

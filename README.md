@@ -12,12 +12,9 @@
 | :---: | :---: | :---: | :---: |
 | **2,000+** | **20+** · 100 demos each | **2 / 3 / 4 / 8 arms** | **Learn & Evolve** |
 
-
 <a id="openarm-v11"></a>
 
 ## v1.1 · From a real scene to training data
-
-Reconstruct an OpenArm workspace, compare recorded real and simulated grasping, placement and return, and expand one demonstration into varied scene configurations.
 
 ![Left: recorded real workspace. Right: reconstructed simulation.](docs/assets/openarm-real-sim-v1.1.png?v=0a239f93598da0cb)
 
@@ -25,11 +22,7 @@ Reconstruct an OpenArm workspace, compare recorded real and simulated grasping, 
 
 [▶ Watch the 75-second real/simulation and Data Scaling film](https://worldagents-c.github.io/MultiDojo2/assets/openarm-data-scaling-v1.1.mp4?v=0f37a5cf7a8b9b35)
 
-**OpenArm adds 1,000 training demonstrations: 500 independent native simulations + 500 appearance derivatives sharing trajectories.** 900 train / 100 validation; bilingual color instructions, 15 Hz images and 30 Hz actions. Loading instructions are in the dataset.
-
 [ Download the OpenArm 1,000 demonstrations → ](https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1) · [Release and evidence notes](docs/OPENARM-V1.1.md)
-
-Recorded real and simulated scenes are shown side by side. The original simulation operation geometry, collisions, mass and friction settings are preserved. Appearance and camera differences remain; real mass, friction and actuator parameters are not empirically calibrated. This is not zero-gap or arbitrary hardware-transfer verification.
 
 ## Collaboration in action
 

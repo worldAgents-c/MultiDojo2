@@ -31,14 +31,11 @@
 </table>
 <p><a id="openarm-v11"></a></p>
 <h2 id="v11-from-a-real-scene-to-training-data">v1.1 · From a real scene to training data</h2>
-<p>Reconstruct an OpenArm workspace, compare recorded real and simulated grasping, placement and return, and expand one demonstration into varied scene configurations.</p>
 <p><img alt="Left: recorded real workspace. Right: reconstructed simulation." src="assets/openarm-real-sim-v1.1.png?v=0a239f93598da0cb" /></p>
 <video controls playsinline preload="metadata" poster="assets/openarm-data-scaling-v1.1.jpg?v=050ad5b9d3c3ffdd" style="width:100%;height:auto" aria-label="OpenArm Data Scaling"><source src="assets/openarm-data-scaling-v1.1.mp4?v=0f37a5cf7a8b9b35" type="video/mp4"></video>
 
 <p><a href="assets/openarm-data-scaling-v1.1.mp4?v=0f37a5cf7a8b9b35">▶ Watch the 75-second real/simulation and Data Scaling film</a></p>
-<p><strong>OpenArm adds 1,000 training demonstrations: 500 independent native simulations + 500 appearance derivatives sharing trajectories.</strong> 900 train / 100 validation; bilingual color instructions, 15 Hz images and 30 Hz actions. Loading instructions are in the dataset.</p>
 <p><a href="https://huggingface.co/datasets/WorldAgents-c/MultiDojo2/tree/main/openarm-training1000-v1"> Download the OpenArm 1,000 demonstrations → </a> · <a href="OPENARM-V1.1.md">Release and evidence notes</a></p>
-<p>Recorded real and simulated scenes are shown side by side. The original simulation operation geometry, collisions, mass and friction settings are preserved. Appearance and camera differences remain; real mass, friction and actuator parameters are not empirically calibrated. This is not zero-gap or arbitrary hardware-transfer verification.</p>
 <h2 id="collaboration-in-action">Collaboration in action</h2>
 <p><a href="assets/fan-isomorphic.mp4?v=8cd024945abab6dc"><img alt="Ten homogeneous robot arms assemble a fan" src="assets/fan-isomorphic.gif?v=a4aa7ab143a86222" /></a></p>
 <p align="center"><a href="assets/fan-isomorphic.mp4?v=8cd024945abab6dc">▶ Watch the complete ten-arm assembly</a> · <a href="assets/collaboration-overview.mp4?v=6367e5af1178d0d2">Watch the collection overview</a></p>
